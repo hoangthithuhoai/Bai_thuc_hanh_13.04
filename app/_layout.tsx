@@ -14,6 +14,9 @@ export default function RootLayout() {
         <Stack.Screen name="number-input" />
         <Stack.Screen name="verification" />
         <Stack.Screen name="select-location" />
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="product" />
+        <Stack.Screen name="beverages" />
       </Stack>
     </SafeAreaProvider>
   );

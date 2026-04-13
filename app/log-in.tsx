@@ -63,7 +63,7 @@ export default function LogInScreen() {
 
           <TouchableOpacity 
             style={styles.loginButton}
-            onPress={() => alert('Đăng nhập thành công!')}
+            onPress={() => router.replace('/(tabs)')}
           >
             <Text style={styles.loginButtonText}>Log In</Text>
           </TouchableOpacity>
